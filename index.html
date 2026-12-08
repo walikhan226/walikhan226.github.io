@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wali Khan · Software Engineer (.NET, Flutter, Full-stack)</title>
+<meta name="description" content="Wali Khan: software engineer in Karachi. Enterprise .NET and CPQ at servicePath, Techlogix; 15+ shipped mobile apps; full-stack web. Open to freelance and full-time roles.">
+<meta property="og:title" content="Wali Khan · Software Engineer">
+<meta property="og:description" content="Enterprise .NET, full-stack web and Flutter/Kotlin mobile apps. Open to freelance and full-time roles.">
+<meta property="og:image" content="assets/wali.jpg">
+<style>
+  :root {
+    --bg: #ffffff; --surface: #f6f7f9; --border: #e4e6ea;
+    --text: #15171a; --muted: #5d636c; --accent: #1b64be; --accent-soft: #e8f1fc;
+    --radius: 14px; --max: 1080px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0f1115; --surface: #171a20; --border: #262a32; --text: #eceef1; --muted: #9aa1ab; --accent: #6aabf1; --accent-soft: #16263a; }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 "Segoe UI Variable", "Segoe UI", Inter, system-ui, -apple-system, sans-serif; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+
+  nav { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+  nav .brand { font-weight: 650; color: var(--text); }
+  nav ul { display: flex; gap: 22px; list-style: none; margin: 0; padding: 0; font-size: 15px; }
+  nav ul a { color: var(--muted); }
+  nav ul a:hover { color: var(--text); text-decoration: none; }
+  @media (max-width: 640px) { nav ul { gap: 14px; font-size: 14px; } nav ul li.hide-sm { display: none; } }
+
+  header.hero { padding: 88px 0 64px; }
+  .eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; color: var(--muted); background: var(--surface); border: 1px solid var(--border); padding: 4px 12px; border-radius: 999px; }
+  .eyebrow .dot { width: 8px; height: 8px; border-radius: 50%; background: #18a058; }
+  h1 { font-size: clamp(36px, 6vw, 56px); line-height: 1.1; letter-spacing: -0.02em; margin: 20px 0 16px; }
+  .lead { font-size: clamp(17px, 2.2vw, 20px); color: var(--muted); max-width: 720px; margin: 0; }
+  .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 11px 18px; border-radius: 10px; font-weight: 600; font-size: 15px; border: 1px solid var(--border); color: var(--text); background: var(--surface); }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn:hover { text-decoration: none; filter: brightness(1.05); }
+  .hero-top { display: grid; grid-template-columns: 1fr 220px; gap: 40px; align-items: center; }
+  .avatar { width: 220px; height: 220px; border-radius: 50%; object-fit: cover; border: 4px solid var(--surface); box-shadow: 0 0 0 1px var(--border), 0 10px 30px rgba(0,0,0,.12); }
+  @media (max-width: 760px) { .hero-top { grid-template-columns: 1fr; } .avatar { width: 120px; height: 120px; order: -1; } }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 48px; }
+  .stat { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px 18px; }
+  .stat b { display: block; font-size: 26px; letter-spacing: -0.01em; }
+  .stat span { color: var(--muted); font-size: 14px; }
+  @media (max-width: 760px) { .stats { grid-template-columns: repeat(2, 1fr); } .stat b { font-size: 19px; } }
+
+  section { padding: 64px 0; border-top: 1px solid var(--border); }
+  h2 { font-size: 28px; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .sub { color: var(--muted); margin: 0 0 32px; max-width: 680px; }
+
+  .job { display: grid; grid-template-columns: 200px 1fr; gap: 24px; padding: 28px 0; border-bottom: 1px solid var(--border); }
+  .job:last-child { border-bottom: 0; }
+  .job .when { color: var(--muted); font-size: 15px; }
+  .job .when b { display: block; color: var(--text); font-size: 16px; }
+  .job h3 { margin: 0 0 4px; font-size: 20px; }
+  .job .org { color: var(--muted); margin-bottom: 12px; }
+  .job ul { margin: 0 0 14px; padding-left: 20px; }
+  .job li { margin: 4px 0; }
+  @media (max-width: 700px) { .job { grid-template-columns: 1fr; gap: 6px; } }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag { font-size: 13px; padding: 3px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-weight: 500; }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 16px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px; display: flex; flex-direction: column; }
+  .card h3 { margin: 0 0 6px; font-size: 18px; }
+  .card p { margin: 0 0 14px; color: var(--muted); font-size: 15px; flex: 1; }
+  .card .links { margin-top: 12px; font-size: 14px; display: flex; gap: 14px; }
+  .badge { font-size: 12px; color: var(--muted); border: 1px solid var(--border); border-radius: 6px; padding: 1px 7px; margin-left: 6px; vertical-align: 2px; font-weight: 500; }
+
+  .shots { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 18px; }
+  .shot { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; }
+  .shot button { all: unset; cursor: zoom-in; display: block; aspect-ratio: 16 / 9; overflow: hidden; background: #e9ecf1; }
+  .shot button:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+  .shot img { width: 100%; height: 100%; object-fit: cover; object-position: center; transition: transform .3s; display: block; }
+  .shot button:hover img { transform: scale(1.03); }
+  .shot .meta { padding: 16px 18px 18px; }
+  .shot h3 { margin: 0 0 4px; font-size: 17px; }
+  .shot p { margin: 0 0 10px; color: var(--muted); font-size: 14.5px; }
+
+  .clients img { width: 100%; border-radius: var(--radius); border: 1px solid var(--border); display: block; }
+
+  .skills { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
+  .skills .card h3 { font-size: 15px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+
+  .contact { text-align: center; }
+  .contact .cta { justify-content: center; }
+  footer { padding: 28px 0 40px; color: var(--muted); font-size: 14px; text-align: center; }
+
+  dialog { border: 0; padding: 0; background: transparent; max-width: 96vw; max-height: 94vh; }
+  dialog::backdrop { background: rgba(0,0,0,.82); }
+  dialog img { max-width: 96vw; max-height: 88vh; display: block; border-radius: 10px; }
+  dialog .bar { display: flex; justify-content: space-between; align-items: center; color: #fff; padding: 8px 2px; font-size: 15px; }
+  dialog button { background: rgba(255,255,255,.14); color: #fff; border: 0; border-radius: 8px; padding: 6px 12px; font: inherit; cursor: pointer; }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Wali Khan</a>
+    <ul>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li class="hide-sm"><a href="#client-work">Client work</a></li>
+      <li class="hide-sm"><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-top">
+    <div>
+    <span class="eyebrow"><span class="dot"></span> Open to freelance, contract and full-time roles</span>
+    <h1>Software engineer building enterprise systems, web apps and mobile apps.</h1>
+    <p class="lead">I'm Wali, a .NET and full-stack engineer in Karachi, Pakistan, now a Technical Analyst at <b>servicePath</b> working on enterprise CPQ software. Before that I spent over two years at <b>Techlogix</b> and shipped 15+ mobile apps for clients in Pakistan, the UAE, Europe and the US.</p>
+    <div class="cta">
+      <a class="btn primary" href="#contact">Work with me</a>
+      <a class="btn" href="https://github.com/walikhan226" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://pk.linkedin.com/in/wali-khan-2887a9160" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    </div>
+    <img class="avatar" src="assets/wali.jpg" alt="Wali Khan" width="220" height="220">
+    </div>
+    <div class="stats">
+      <div class="stat"><b>6+ years</b><span>building software</span></div>
+      <div class="stat"><b>15+</b><span>apps shipped to Google Play and the App Store</span></div>
+      <div class="stat"><b>9</b><span>freelance clients across 5 countries</span></div>
+      <div class="stat"><b>.NET · Flutter · TS</b><span>backend, mobile and web</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <p class="sub">Enterprise engineering at product and services companies, plus a few years of freelance work for clients worldwide.</p>
+
+    <div class="job">
+      <div class="when"><b>Jul 2024 – Present</b>Remote · Canada</div>
+      <div>
+        <h3>Technical Analyst</h3>
+        <div class="org">servicePath: enterprise Configure, Price, Quote (CPQ) software</div>
+        <ul>
+          <li>Develop and maintain enterprise CPQ applications used by large B2B sales teams to configure products, price them and generate quotes.</li>
+          <li>Build backend features and APIs in C# and ASP.NET Web API, and maintain legacy WCF services.</li>
+          <li>Work on Salesforce and other enterprise integrations that connect CPQ to customers' CRM and business systems.</li>
+          <li>Investigate and resolve client-reported technical issues, from reproduction to fix.</li>
+          <li>Turn business requirements into technical solutions; test, document and review code in an Agile/Scrum team.</li>
+        </ul>
+        <div class="tags"><span class="tag">C#</span><span class="tag">ASP.NET Web API</span><span class="tag">WCF</span><span class="tag">Angular</span><span class="tag">jQuery</span><span class="tag">RavenDB</span><span class="tag">PowerShell</span><span class="tag">Salesforce</span></div>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="when"><b>Mar 2022 – Jul 2024</b>Karachi, Pakistan</div>
+      <div>
+        <h3>Software Engineer</h3>
+        <div class="org">Techlogix: enterprise software for international clients</div>
+        <ul>
+          <li>Developed and maintained backend applications in C# and .NET.</li>
+          <li>Built and maintained REST APIs and backend services.</li>
+          <li>Worked with SQL databases, including query and database performance optimization.</li>
+          <li>Integrated third-party services and cloud platforms.</li>
+          <li>Troubleshot production issues, took part in requirements analysis and technical discussions, and did code reviews.</li>
+        </ul>
+        <div class="tags"><span class="tag">C#</span><span class="tag">.NET</span><span class="tag">REST APIs</span><span class="tag">SQL Server</span><span class="tag">Integrations</span><span class="tag">Cloud</span></div>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="when"><b>2020 – 2022</b>Remote</div>
+      <div>
+        <h3>Freelance Mobile &amp; Web Developer</h3>
+        <div class="org">Independent: clients in Pakistan, UAE, Switzerland, Oman and the US</div>
+        <ul>
+          <li>Designed and built cross-platform apps in Flutter with Node.js and Firebase backends: property portals, marketplaces, home-services booking, delivery and chat apps.</li>
+          <li>Published 15+ apps to Google Play and several to the App Store.</li>
+          <li>Built English/Arabic (RTL) apps for UAE government-services clients.</li>
+          <li>Built and deployed websites and a scraping and notification service (NOAA tide and water-temperature alerts) for a US client.</li>
+        </ul>
+        <div class="tags"><span class="tag">Flutter</span><span class="tag">Dart</span><span class="tag">Node.js</span><span class="tag">Firebase</span><span class="tag">MongoDB</span><span class="tag">Stripe</span><span class="tag">Twilio</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Recent projects</h2>
+    <p class="sub">Things I've built recently on my own time. Some repositories are private; demos and code walkthroughs are available on request.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>EPHEM <span class="badge">Flutter</span></h3>
+        <p>Privacy-first peer-to-peer chat. Messages live only in device memory and travel over encrypted WebRTC data channels. It has full-mesh rooms of up to 5 peers, Lamport-clock message ordering, chunked history sync for late joiners, and room capacity and host re-election enforced by PostgreSQL triggers.</p>
+        <div class="tags"><span class="tag">Flutter</span><span class="tag">WebRTC</span><span class="tag">Supabase</span><span class="tag">PostgreSQL</span></div>
+      </div>
+      <div class="card">
+        <h3>matab: clinic management SaaS <span class="badge">Web</span></h3>
+        <p>A multi-tenant clinic system where each clinic only ever sees its own data. It covers staff and roles, patients, appointments with a double-booking guard, walk-in tokens, prescriptions, billing, plans and usage limits, and an audit log.</p>
+        <div class="tags"><span class="tag">Next.js</span><span class="tag">Payload CMS</span><span class="tag">MongoDB</span><span class="tag">TypeScript</span></div>
+        <div class="links"><a href="https://kinetic-tree-app.vercel.app" target="_blank" rel="noopener">Live demo →</a></div>
+      </div>
+      <div class="card">
+        <h3>JobFlow <span class="badge">Desktop</span></h3>
+        <p>A local job-search assistant that tailors a CV to any job description, imports years of Gmail history through MCP and turns it into an application tracker, and shows response-rate, interview and timeline analytics.</p>
+        <div class="tags"><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">Prisma</span><span class="tag">Claude</span><span class="tag">MCP</span></div>
+      </div>
+      <div class="card">
+        <h3>Restaurant POS <span class="badge">Flutter</span></h3>
+        <p>An offline-first point-of-sale system for restaurant counters, with an order register, held orders, dine-in/takeaway/delivery, cash, card and QR payments, thermal receipts and searchable order history.</p>
+        <div class="tags"><span class="tag">Flutter</span><span class="tag">SQLite</span></div>
+      </div>
+      <div class="card">
+        <h3>WPlayer <span class="badge">Android</span></h3>
+        <p>A native Android media player written in Kotlin.</p>
+        <div class="tags"><span class="tag">Kotlin</span><span class="tag">Android</span></div>
+        <div class="links"><a href="https://github.com/walikhan226/wplayer-privacy" target="_blank" rel="noopener">Privacy policy →</a></div>
+      </div>
+      <div class="card">
+        <h3>Redirect Blocker <span class="badge">Chrome</span></h3>
+        <p>A Manifest V3 Chrome extension that blocks unwanted redirects, script popups and a list of ad networks, with a host list synced through Chrome Sync.</p>
+        <div class="tags"><span class="tag">JavaScript</span><span class="tag">Chrome Extensions</span></div>
+        <div class="links"><a href="https://github.com/walikhan226/redirect-blocker-site" target="_blank" rel="noopener">Site →</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="client-work">
+  <div class="wrap">
+    <h2>Client work</h2>
+    <p class="sub">A selection of apps and sites I built for clients from 2020 to 2022. Click any image to enlarge it.</p>
+    <div class="shots">
+      <div class="shot"><button data-full="assets/work/abaadee.jpg" aria-label="Enlarge Abaadee screenshots"><img src="assets/work/abaadee.jpg" alt="Abaadee property portal app screens" loading="lazy"></button>
+        <div class="meta"><h3>Abaadee: property portal</h3><p>Real-estate marketplace with map search by drawn area, listings, agents, developers and projects, reviews, chat and listing management.</p><div class="tags"><span class="tag">Flutter</span><span class="tag">Maps</span></div></div></div>
+      <div class="shot"><button data-full="assets/work/barberswork.jpg" aria-label="Enlarge BarbersWork screenshots"><img src="assets/work/barberswork.jpg" alt="BarbersWork marketplace app screens" loading="lazy"></button>
+        <div class="meta"><h3>BarbersWork: jobs and marketplace</h3><p>A two-sided app for salon owners and barbers, with hiring, booth rental, portfolios, reviews, chat, products and payments.</p><div class="tags"><span class="tag">Flutter</span><span class="tag">Node.js</span><span class="tag">Firebase</span></div></div></div>
+      <div class="shot"><button data-full="assets/work/fixdar.jpg" aria-label="Enlarge Fixdar screenshots"><img src="assets/work/fixdar.jpg" alt="Fixdar home services app screens" loading="lazy"></button>
+        <div class="meta"><h3>Fixdar: home services</h3><p>On-demand booking for car service, electricians, carpenters and AC technicians across Karachi.</p><div class="tags"><span class="tag">Flutter</span></div></div></div>
+      <div class="shot"><button data-full="assets/work/khallsha.jpg" aria-label="Enlarge Khalls-ha screenshots"><img src="assets/work/khallsha.jpg" alt="Khalls-ha UAE services app screens in English and Arabic" loading="lazy"></button>
+        <div class="meta"><h3>Khalls-ha: UAE services</h3><p>An English/Arabic (RTL) app for ordering Tasheel, Tadbeer, health insurance, notary and judicial services in the UAE.</p><div class="tags"><span class="tag">Flutter</span><span class="tag">RTL</span></div></div></div>
+      <div class="shot"><button data-full="assets/work/dealnow.jpg" aria-label="Enlarge DealNow screenshots"><img src="assets/work/dealnow.jpg" alt="DealNow shopping app screens" loading="lazy"></button>
+        <div class="meta"><h3>DealNow: B2B shopping and delivery</h3><p>Deals, shopping lists, store management, chat and notifications for a grocery and food-delivery platform.</p><div class="tags"><span class="tag">Flutter</span></div></div></div>
+      <div class="shot"><button data-full="assets/work/choise.jpg" aria-label="Enlarge Choise screenshots"><img src="assets/work/choise.jpg" alt="Choise second-hand marketplace app screens" loading="lazy"></button>
+        <div class="meta"><h3>Choise: second-hand marketplace</h3><p>A buy-and-sell marketplace in the style of OLX or eBay, with categories, location radius search and listing creation.</p><div class="tags"><span class="tag">Flutter</span></div></div></div>
+      <div class="shot"><button data-full="assets/work/status-saver.jpg" aria-label="Enlarge Status Saver screenshots"><img src="assets/work/status-saver.jpg" alt="Status Saver app on Google Play" loading="lazy"></button>
+        <div class="meta"><h3>Status Saver <span class="badge">Google Play</span></h3><p>Save, view and share WhatsApp statuses in one tap.</p><div class="tags"><span class="tag">Flutter</span></div><div class="links"><a href="https://github.com/walikhan226/status_saver_flutter" target="_blank" rel="noopener">Code →</a></div></div></div>
+      <div class="shot"><button data-full="assets/work/websites.jpg" aria-label="Enlarge websites screenshots"><img src="assets/work/websites.jpg" alt="Client websites" loading="lazy"></button>
+        <div class="meta"><h3>Websites</h3><p>Funky Shirts, Digitalized, Chapter XXVIII, Bulldog Real Estate (Zurich) and Alwifaaq (Oman).</p><div class="tags"><span class="tag">Web</span><span class="tag">E-commerce</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="clients">
+  <div class="wrap clients">
+    <h2>Clients I've worked with</h2>
+    <p class="sub">BarbersWork, Abaadee, Fixdar, Aumet, Funky Shirts, EVC², Digitalized, Quantum 7 Solution and Zunfthaus.</p>
+    <img src="assets/work/clients.jpg" alt="Client logos: BarbersWork, Abaadee, Fixdar, Aumet, Funky Shirts, EVC², Digitalized, Quantum 7 Solution, Zunfthaus" loading="lazy">
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <p class="sub">The tools I reach for most.</p>
+    <div class="skills">
+      <div class="card"><h3>Backend</h3><p>C#, .NET / ASP.NET Web API, WCF, REST APIs, Node.js, Express, Clean Architecture</p></div>
+      <div class="card"><h3>Frontend &amp; web</h3><p>TypeScript, Next.js, React, Angular, jQuery, HTML5, CSS</p></div>
+      <div class="card"><h3>Mobile</h3><p>Flutter / Dart, Kotlin (Android), Firebase, WebRTC, Play Store and App Store releases</p></div>
+      <div class="card"><h3>Data</h3><p>SQL Server, RavenDB, PostgreSQL / Supabase, MongoDB, MySQL, SQLite</p></div>
+      <div class="card"><h3>Integrations</h3><p>Salesforce, Stripe, Twilio, SendGrid, Agora, Google and Facebook auth</p></div>
+      <div class="card"><h3>Ways of working</h3><p>Agile/Scrum, code review, production support, requirements analysis, PowerShell automation, Azure, GCP, Vercel</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Let's work together</h2>
+    <p class="sub" style="margin-left:auto;margin-right:auto">I'm open to freelance and contract projects and to full-time roles. The fastest way to reach me is LinkedIn.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://pk.linkedin.com/in/wali-khan-2887a9160" target="_blank" rel="noopener">Message me on LinkedIn</a>
+      <a class="btn" href="https://github.com/walikhan226" target="_blank" rel="noopener">See my GitHub</a>
+    </div>
+  </div>
+</section>
+
+<footer>© <span id="y">2026</span> Wali Khan · Karachi, Pakistan</footer>
+
+<dialog id="viewer" aria-label="Screenshot viewer">
+  <div class="bar"><span id="viewer-title"></span><button type="button" id="viewer-close">Close ✕</button></div>
+  <img id="viewer-img" alt="">
+</dialog>
+
+<script>
+  document.getElementById("y").textContent = new Date().getFullYear();
+  const dlg = document.getElementById("viewer"), img = document.getElementById("viewer-img"), title = document.getElementById("viewer-title");
+  document.querySelectorAll(".shot button").forEach((b) => b.addEventListener("click", () => {
+    const thumb = b.querySelector("img");
+    img.src = b.dataset.full; img.alt = thumb.alt; title.textContent = b.closest(".shot").querySelector("h3").textContent;
+    dlg.showModal();
+  }));
+  document.getElementById("viewer-close").addEventListener("click", () => dlg.close());
+  dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
+</script>
+</body>
+</html>
